@@ -1,0 +1,11 @@
+NAME : single.3218.tour
+COMMENT : Length = 3218
+COMMENT : Found by LKH [Keld Helsgaun] Wed Aug 21 14:44:45 2024
+TYPE : TOUR
+DIMENSION : 3
+TOUR_SECTION
+1
+3
+2
+-1
+EOF
