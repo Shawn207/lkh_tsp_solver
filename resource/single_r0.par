@@ -1,0 +1,4 @@
+PROBLEM_FILE = /root/home/catkin_ws/src/lkh_tsp_solver/resource//single_r0.tsp
+GAIN23 = NO
+OUTPUT_TOUR_FILE =/root/home/catkin_ws/src/lkh_tsp_solver/resource//single_r0.txt
+RUNS = 1

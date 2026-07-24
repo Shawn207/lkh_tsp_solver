@@ -1,4 +1,4 @@
-PROBLEM_FILE = /home/xiaoyang/test_ws/src/lkh_tsp_solver/resource/single.tsp
+PROBLEM_FILE = /root/home/catkin_ws/src/lkh_tsp_solver/resource//single.tsp
 GAIN23 = NO
-OUTPUT_TOUR_FILE =/home/xiaoyang/test_ws/src/lkh_tsp_solver/resource/single.txt
+OUTPUT_TOUR_FILE =/root/home/catkin_ws/src/lkh_tsp_solver/resource//single.txt
 RUNS = 1

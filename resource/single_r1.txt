@@ -1,0 +1,24 @@
+NAME : single_r1.5362.tour
+COMMENT : Length = 5362
+COMMENT : Found by LKH [Keld Helsgaun] Thu Jul 16 21:07:44 2026
+TYPE : TOUR
+DIMENSION : 16
+TOUR_SECTION
+1
+6
+7
+5
+4
+3
+2
+15
+16
+14
+13
+12
+8
+11
+10
+9
+-1
+EOF
